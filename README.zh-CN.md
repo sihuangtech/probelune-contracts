@@ -22,7 +22,7 @@ go get github.com/sihuangtech/probelune-contracts@v0.1.1
 
 协议 v1、模块 v0.1.1。兼容字段可增量添加；破坏性变更必须升级协议主版本。
 
-发布记录统一维护在 [GitHub Releases](https://github.com/sihuangtech/probelune-contracts/releases)。
+发布记录统一维护在 [GitHub Releases](https://github.com/sihuangtech/probelune-contracts/releases)，各版本改动见[更新日志](CHANGELOG.zh-CN.md)。
 
 文档：[节点协议](docs/PROTOCOL.md)、[HTTP API](docs/API.md)、[JSON Schema](schemas/check.schema.json)、[OpenAPI](openapi.yaml)。
 

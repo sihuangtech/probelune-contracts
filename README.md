@@ -59,7 +59,7 @@ go vet ./...
 go test ./...
 ```
 
-Release notes are maintained in [GitHub Releases](https://github.com/sihuangtech/probelune-contracts/releases).
+Release notes are maintained in [GitHub Releases](https://github.com/sihuangtech/probelune-contracts/releases). See the [Changelog](CHANGELOG.md) for changes in each version.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Licensed under GPL-3.0-or-later; see [LICENSE](LICENSE).
 
